@@ -1,5 +1,7 @@
 import React,{ useState} from 'react';
 import './App.css';
+import TodoForm from './components/TodoForm.jsx';
+import TodoList from './components/TodoList.jsx';
 
 const App = () => {
 
@@ -51,27 +53,10 @@ const App = () => {
     <div className='App'>
       <div className="container">
         <h1>Todo List App</h1>
-        <form className='todoForm' onSubmit={hanndleSubmit} >
-          <input type="text" name="todoInput" id="todoInput" />
-          <button type='submit'> {editTodo ? "Update" : "Add"} </button>
-        </form>
+        
+        <TodoForm hanndleSubmit={hanndleSubmit} editTodo={editTodo} />
 
-        <ul className='todoList'>
-        {
-        todos.length === 0 ? 
-        <p>No todos available. Please add some todos.</p> : 
-        
-        todos.map((todo) => (
-          
-            <li className='singleTodo' style={{color: todo.id == editTodo ? "red" : "white"}}>
-              <span className='todoText' key={todo.id}> {todo.text} </span>
-              <button onClick={() => handleEdit(todo.id)}> Edit </button>
-              <button onClick={() => handleDelete(todo.id)}> Delete </button>
-            </li>
-        
-        ))
-        }
-        </ul>
+        <TodoList todos={todos} handleEdit={handleEdit} handleDelete={handleDelete} editTodo={editTodo} />
 
       </div>
     </div>
