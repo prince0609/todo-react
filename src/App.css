@@ -1,0 +1,75 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.App {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #282c34;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  border: 1px solid #666;
+  padding: 20px;
+  border-radius: 4px;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px
+} 
+
+
+.todoForm {
+  display: flex;
+  gap: 10px;
+  width: 400px;
+  justify-content: space-around;
+}
+
+input[type="text"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  width: 80%;
+  border: none;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  /* background-color: #61dafb; */
+  color: #282c34;
+  cursor: pointer;
+  margin: 0 5px;
+  transition: background-color 0.3s ease;
+}
+
+.allTodos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.singleTodo {
+  border-radius: 50px;
+  background-color: #0aa;
+  padding: 10px 20px;
+  margin: 10px 0;
+  display: flex;
+  width: 400px;
+  align-items: center;
+}
+
+.todoText {
+  flex: 1;
+  text-align: left;
+}
